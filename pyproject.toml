@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dockopsy"
+version = "0.1.0"
+description = "Privacy-first single-purpose CLI agent for Docker & BuildKit build-failure root-cause forensics, Shannon-entropy secret scrubbing, and verified Dockerfile unified diff patch synthesis."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "krishivmshah-source"}]
+dependencies = []
+
+[project.scripts]
+dockopsy = "dockopsy.cli:main"
